@@ -3,3 +3,7 @@ Payload/
 *.ipa
 .DS_Store
 xcuserdata/
+
+# Local signing certificates and private keys
+*.p12
+*.pfx
